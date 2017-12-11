@@ -40,7 +40,8 @@ Lawtext (\*.law.txt) は `法令標準XML <http://search.e-gov.go.jp/servlet/Pub
 - こちらからお試しください: https://yamachig.github.io/lawtext-app/ (IE以外のブラウザでご利用ください☺)
 - オフライン版をダウンロード: https://github.com/yamachig/lawtext-app/blob/master/app.zip?raw=true
 
-------------
+Screenshots / スクリーンショット
+========================
 
 .. image:: images/screenshot1.png
     :target: images/screenshot1.png
