@@ -42,6 +42,12 @@ Lawtext (\*.law.txt) は `法令標準XML <http://search.e-gov.go.jp/servlet/Pub
 
 ------------
 
+.. image:: images/screenshot1.*
+
+.. image:: images/screenshot2.*
+
+
+
 Example of Lawtext file / Lawtextファイルの例
 ========================
 
