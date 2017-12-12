@@ -51,6 +51,10 @@ Screenshots / スクリーンショット
     :target: images/screenshot2.png
 
 
+.. image:: images/screenshot3.png
+    :target: images/screenshot3.png
+
+
 
 Example of Lawtext file / Lawtextファイルの例
 ========================
