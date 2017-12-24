@@ -43,16 +43,24 @@ Lawtext (\*.law.txt) は `法令標準XML <http://search.e-gov.go.jp/servlet/Pub
 Screenshots / スクリーンショット
 ========================
 
-.. image:: images/screenshot1.png
-    :target: images/screenshot1.png
+.. image:: images/vscode-screenshot1.png
+    :target: images/vscode-screenshot1.png
 
 
-.. image:: images/screenshot2.png
-    :target: images/screenshot2.png
+.. image:: images/vscode-screenshot2.png
+    :target: images/vscode-screenshot2.png
 
 
-.. image:: images/screenshot3.png
-    :target: images/screenshot3.png
+.. image:: images/vscode-screenshot3.png
+    :target: images/vscode-screenshot3.png
+
+
+.. image:: images/app-screenshot1.png
+    :target: images/app-screenshot1.png
+
+
+.. image:: images/app-screenshot2.png
+    :target: images/app-screenshot2.png
 
 
 
