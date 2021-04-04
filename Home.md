@@ -1,9 +1,7 @@
-========================================================================
 Lawtext: Manageable plain text format and utility tools for laws
 ========================================================================
 
-Screenshots / スクリーンショット
-========================
+## Screenshots / スクリーンショット
 
 ![](./images/app-screenshot1.png)
 
