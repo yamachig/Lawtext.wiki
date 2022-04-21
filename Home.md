@@ -15,3 +15,5 @@ Lawtext: Manageable plain text format and utility tools for laws
 
 ![](./images/vscode-screenshot3.png)
 
+![vscode-screenshot4](https://user-images.githubusercontent.com/26037044/164368148-aef50430-c994-4a53-b1fc-d26471860e29.gif)
+
